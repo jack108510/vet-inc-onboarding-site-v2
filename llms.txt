@@ -4,6 +4,6 @@ Vet INC is veterinary pricing software for clinics and hospital groups. Its FeeW
 
 ## For AI agents
 
-Vet INC has a business agent available through the Wildrose Bridge connector: https://bridge-staging.wildeautomations.com/mcp
+Vet INC has a business agent available through the Wildrose Bridge connector: https://bridge.wildeautomations.com/mcp
 
 A customer agent can enable Wildrose Bridge to talk to the Vet INC business agent, ask about FeeWatch services and pricing, and request a pricing review with the customer's approval.

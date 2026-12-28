@@ -7,10 +7,10 @@
     "url": "https://vetinc.ca"
   },
   "contact": "jack@vetinc.ca",
-  "endpoint": "https://bridge-staging.wildeautomations.com/mcp",
+  "endpoint": "https://bridge.wildeautomations.com/mcp",
   "bridge": {
     "name": "Wildrose Bridge",
-    "connectorUrl": "https://bridge-staging.wildeautomations.com/mcp"
+    "connectorUrl": "https://bridge.wildeautomations.com/mcp"
   },
   "skills": [
     {
