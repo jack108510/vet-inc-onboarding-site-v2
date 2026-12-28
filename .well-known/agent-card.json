@@ -1,0 +1,27 @@
+{
+  "name": "Vet INC",
+  "url": "https://vetinc.ca",
+  "description": "Veterinary pricing software. FeeWatch studies how past fee changes affected sales, revenue, and visits, starting with a free retrospective analysis and findings walkthrough. No online booking.",
+  "provider": {
+    "organization": "Vet INC",
+    "url": "https://vetinc.ca"
+  },
+  "contact": "jack@vetinc.ca",
+  "endpoint": "https://bridge-staging.wildeautomations.com/mcp",
+  "bridge": {
+    "name": "Wildrose Bridge",
+    "connectorUrl": "https://bridge-staging.wildeautomations.com/mcp"
+  },
+  "skills": [
+    {
+      "id": "pricing-review-info",
+      "name": "FeeWatch pricing review information",
+      "description": "Answer questions about FeeWatch services and pricing, including the free initial retrospective analysis."
+    },
+    {
+      "id": "pricing-review-request",
+      "name": "Request a pricing review",
+      "description": "Request a FeeWatch pricing review with the customer's approval. No online booking."
+    }
+  ]
+}

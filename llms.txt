@@ -1,0 +1,9 @@
+# Vet INC
+
+Vet INC is veterinary pricing software for clinics and hospital groups. Its FeeWatch product studies how past fee changes affected sales, revenue, and visits, starting with a free retrospective analysis and findings walkthrough. There is no paid commitment to request the free analysis. Vet INC does not offer online booking. Contact: jack@vetinc.ca. Website: https://vetinc.ca
+
+## For AI agents
+
+Vet INC has a business agent available through the Wildrose Bridge connector: https://bridge-staging.wildeautomations.com/mcp
+
+A customer agent can enable Wildrose Bridge to talk to the Vet INC business agent, ask about FeeWatch services and pricing, and request a pricing review with the customer's approval.
